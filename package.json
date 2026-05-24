@@ -1,0 +1,13 @@
+{
+  "name": "amm-project",
+  "version": "1.0.0",
+  "description": "Automated Market Maker (AMM) implementation using constant product formula",
+  "main": "src/amm.js",
+  "scripts": {
+    "test": "jest --verbose"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "license": "MIT"
+}
